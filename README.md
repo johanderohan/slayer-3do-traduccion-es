@@ -2,6 +2,8 @@
 
 [![Invítame a un café en Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/johanderohan)
 
+Ficha del proyecto, capturas y más traducciones al castellano en **[Parches en Castellano](https://parchesencastellano.com/traducciones/3do/slayer)**.
+
 Traducción al castellano de Advanced Dungeons & Dragons: Slayer para 3DO. Crea un personaje, configura la mazmorra y explora sus pasillos en primera persona.
 
 🎁 Un regalo de Navidad para quienes disfrutáis explorando mazmorras. ¡Feliz Navidad y a por más traducciones en 2027!
